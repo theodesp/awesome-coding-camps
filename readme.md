@@ -88,6 +88,7 @@ This list aims to be a curated set of free high quality educational resources to
 - [airpair](https://www.airpair.com/) - Online technical articles and free programming resources.
 - [Postgresql Exercises](https://pgexercises.com/) - Excercises for PostgreSQL.
 - [Learn git branching](http://learngitbranching.js.org/) - Learn Git Branching.
+- [Git Rescue Lab](https://deepakdevlabs18.github.io/git-rescue-lab/) - Practice recovering from Git mistakes in six browser exercises.
 - [Flexbox Defence](http://www.flexboxdefense.com/) - Learn Flexbox by playing a game.
 - [Regex Crossword](https://regexcrossword.com/) - Learn Regex by solving Crosswords.
 - [shayhowe](http://learn.shayhowe.com/) - Learn HTML + CSS online.
